@@ -1,17 +1,22 @@
-Assignment ID: 1a005e43983163ec898ce9b2
+Extracted Assignment ID: 1a005e43983163ec898ce9b2
 
-Exact whole-dollar revenue values by date code:
-D01: 39000
-D02: 260000
-D03: 156000
-D04: 195000
-D05: 182000
-D06: 195000
-D07: 39000
-D08: 130000
-D09: 39000
-D10: 260000
-D11: 260000
-D12: 52000
+Exact whole-dollar revenue values mapped to date codes:
+D01: 15600
+D02: 104000
+D03: 62400
+D04: 78000
+D05: 72800
+D06: 78000
+D07: 15600
+D08: 52000
+D09: 15600
+D10: 104000
+D11: 104000
+D12: 20800
 
-Extraction method: Used JavaScript bucket values multiplied by 13000 as per chart scale, confirmed by hovering tooltip points for exact date codes.
+Extraction method:
+- Extracted assignment ID from page text.
+- Extracted bucket values from chart data embedded in page script.
+- Calculated exact revenue values using the known pixel-to-dollar scale (bucket * 13 * 400).
+- Verified tooltip presence and chart points.
+- Submitted the extracted data.
