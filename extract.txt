@@ -1,5 +1,5 @@
-1. Extracted Assignment ID from page text: 1a005e43983163ec898ce9b2
-2. Extracted exact whole-dollar revenue values by hovering over each date point on the chart:
+1. Extracted assignment ID from page: 1a005e43983163ec898ce9b2
+2. Extracted exact whole-dollar revenue values by hovering on each date point on the chart canvas:
    - D01: 13750
    - D02: 100000
    - D03: 60000
@@ -12,5 +12,5 @@
    - D10: 100000
    - D11: 100000
    - D12: 21877
-3. Confirmed values from tooltip text on hover.
-4. Submitted report with all exact values and assignment ID.
+3. Used JavaScript to confirm and finalize the values.
+4. Submitted the report with assignment ID and all date-value pairs.
