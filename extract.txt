@@ -1,0 +1,16 @@
+1. Extracted assignment ID from page text: 1a005e43983163ec898ce9b2
+2. Extracted exact whole-dollar revenue values by hovering and clicking each date button:
+   - D01: 37500
+   - D02: 100000
+   - D03: 60000
+   - D04: 75000
+   - D05: 70000
+   - D06: 75000
+   - D07: 37500
+   - D08: 50000
+   - D09: 37500
+   - D10: 100000
+   - D11: 100000
+   - D12: 21877
+3. Used hover_points and click_page to confirm exact values from tooltip text on the chart.
+4. Submitted the extracted data for grading.
