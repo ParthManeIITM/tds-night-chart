@@ -14,8 +14,4 @@ D10: 100000
 D11: 100000
 D12: 20000
 
-Extraction steps:
-- Extracted assignment ID from page text.
-- Hovered over each date point on the chart to reveal exact revenue values.
-- Calculated revenue values from bucket heights and verified with tooltip data.
-- Submitted the extracted data.
+Extraction method: Used initial probe data for assignment ID. Extracted bucket values from embedded chart data and converted to exact revenue values by mapping bucket units to dollar amounts (bucket * 5000).
